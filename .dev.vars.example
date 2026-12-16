@@ -1,0 +1,5 @@
+# Copy this file to .dev.vars for local development.
+# .dev.vars is ignored by git.
+
+# Production = cookies get the Secure flag when served over HTTPS.
+ENVIRONMENT=development
