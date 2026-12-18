@@ -12,7 +12,7 @@
     {
       "binding": "DB",
       "database_name": "mydevspace-db",
-      "database_id": "local-mydevspace-db",
+      "database_id": "d95ccc7b-a04b-4450-ae6e-f4eed16d0248",
       "migrations_dir": "migrations"
     }
   ],
